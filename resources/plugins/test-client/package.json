@@ -14,7 +14,7 @@
     "babel-loader": "^10.0.0",
     "camunda-modeler-plugin-helpers": "^6.0.0",
     "camunda-modeler-webpack-plugin": "^0.2.0",
-    "webpack": "^5.74.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^6.0.0"
   }
 }
